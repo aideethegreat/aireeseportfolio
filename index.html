@@ -1,0 +1,618 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aireese Fontanilla — Virtual Assistant & Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=Caveat:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- NAV -->
+    <nav>
+      <div class="nav-logo"><span>A</span>ireese</div>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        <button
+          class="theme-btn"
+          id="themeToggle"
+          aria-label="Toggle theme"
+        ></button>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+      <button class="mobile-close" id="mobileClose">✕</button>
+      <a href="#about" onclick="closeMobile()">About</a>
+      <a href="#portfolio" onclick="closeMobile()">Portfolio</a>
+      <a href="#services" onclick="closeMobile()">Services</a>
+      <a href="#contact" onclick="closeMobile()">Contact</a>
+      <button
+        class="theme-btn"
+        id="themeToggle2"
+        style="margin-top: 1rem"
+        aria-label="Toggle theme"
+      ></button>
+    </div>
+
+    <!-- HERO -->
+    <section id="hero">
+      <div class="hero-bg-blob blob1"></div>
+      <div class="hero-bg-blob blob2"></div>
+      <div class="hero-bg-blob blob3"></div>
+
+      <!-- LEFT: Text content -->
+      <div class="hero-content fade-in">
+        <div class="hero-eyebrow">
+          <span class="dot"></span>
+          Available for freelance work
+        </div>
+        <span class="hero-hi">Hi, I'm</span>
+        <h1 class="hero-name">
+          <span class="name-coral">Aireese</span> Fontanilla
+        </h1>
+        <p class="hero-subtitle">
+          <span class="sub-coral">Graphic Design VA</span> · Email Management ·
+          Calendar Management
+        </p>
+        <p class="hero-quote">
+          "I design, I organize, I deliver. You just chill."
+        </p>
+        <div class="hero-cta">
+          <a href="#portfolio" class="btn-hero"> ✦ View Portfolio </a>
+          <a
+            href="#contact"
+            class="btn-hero"
+            style="
+              background: transparent;
+              color: var(--text);
+              border: 1.5px solid var(--border);
+              box-shadow: none;
+            "
+          >
+            Contact Me →
+          </a>
+        </div>
+
+        <!-- Left extras removed -->
+      </div>
+
+      <!-- RIGHT: Photo + floating cards -->
+      <div class="hero-visual fade-in fade-in-delay-2">
+        <div class="hero-photo-wrap">
+          <div class="hero-photo-ring"></div>
+          <div class="hero-photo">
+            <img
+              src="assets/images/prof2.png"
+              alt="Aireese Fontanilla"
+              onerror="
+                this.style.display = 'none';
+                this.parentElement.innerHTML =
+                  '<div class=\'hero-photo-placeholder\'>🌸</div>';
+              "
+            />
+          </div>
+
+          <!-- Floating card: Open to Work -->
+          <div class="hero-float-card card-top">
+            <div class="float-card-icon float-card-icon-work">✦</div>
+            <div class="float-card-text">
+              <span class="float-label">Current Status</span>
+              <span class="float-value">Open to Work ✨</span>
+              <span style="font-size: 0.7rem; color: var(--text3)"
+                >Canva · Email · Calendar</span
+              >
+            </div>
+          </div>
+
+          <!-- Floating card: Specialization -->
+          <div class="hero-float-card card-bottom">
+            <div
+              class="float-card-icon float-card-icon-design"
+              style="background: #fde8ee"
+            >
+              🩷
+            </div>
+            <div class="float-card-text">
+              <span class="float-label">Specialization</span>
+              <span class="float-value">Graphic Design VA 🎨</span>
+              <span style="font-size: 0.7rem; color: var(--text3)"
+                >Canva · Email · Calendar</span
+              >
+            </div>
+          </div>
+
+          <!-- Decorative elements -->
+          <span class="hero-deco hero-deco-1">🌸</span>
+          <span class="hero-deco hero-deco-2">✦</span>
+          <span class="hero-deco hero-deco-3">🤍</span>
+          <span class="hero-deco hero-deco-4">✦</span>
+          <span class="hero-deco hero-deco-5">✧</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="about-grid">
+        <div class="about-visual fade-in">
+          <div class="about-img"><img src="assets/images/profile1.png" /></div>
+          <div class="about-badge">
+            <div class="badge-num">IT</div>
+            <div class="badge-txt">Student & VA</div>
+          </div>
+        </div>
+        <div class="fade-in fade-in-delay-1">
+          <span class="section-label">About Me</span>
+          <h2 class="section-title">
+            The person behind<br /><em>the pixels</em>
+          </h2>
+          <div class="divider"></div>
+          <p style="margin-bottom: 1rem">
+            I'm Aireese — an IT student based in La Union, Philippines with a
+            deep love for design and a passion for helping brands look their
+            absolute best online. What started as a curiosity for aesthetics
+            turned into a skill set I'm genuinely proud of: creating visuals
+            that communicate, connect, and convert.
+          </p>
+          <p style="margin-bottom: 1rem">
+            I'm just getting started as a Graphic Design VA — and I'm also
+            beginning to offer Email Management and Calendar Management
+            services. I bring to every project what I believe matters most:
+            <strong style="color: var(--text)"
+              >fresh creative energy, sharp attention to detail, and a genuine
+              commitment to doing great work.</strong
+            >
+          </p>
+          <p style="margin-bottom: 1.8rem">
+            My goal is simple — to be the creative partner that growing brands
+            actually want. Someone who shows up, listens carefully, and delivers
+            designs that make your brand feel effortlessly polished.
+          </p>
+
+          <div class="about-skills">
+            <span class="skill-pill"
+              ><span class="icon">🎨</span> Canva Design</span
+            >
+            <span class="skill-pill"
+              ><span class="icon">🖊️</span> IbisPaint</span
+            >
+            <span class="skill-pill"
+              ><span class="icon">✏️</span> Graphic Design VA</span
+            >
+            <span class="skill-pill"
+              ><span class="icon">📧</span> Email Management</span
+            >
+            <span class="skill-pill"
+              ><span class="icon">📅</span> Calendar Management</span
+            >
+            <span class="skill-pill"
+              ><span class="icon">🖼️</span> Brand Visuals</span
+            >
+            <span class="skill-pill"
+              ><span class="icon">📱</span> Social Media Graphics</span
+            >
+          </div>
+
+          <div class="about-values">
+            <div class="value-item">
+              <span class="value-icon">⚡</span>
+              <div>
+                <div class="value-name">Fast Learner</div>
+                <div class="value-desc">Always leveling up my skills</div>
+              </div>
+            </div>
+            <div class="value-item">
+              <span class="value-icon">🔍</span>
+              <div>
+                <div class="value-name">Detail-Oriented</div>
+                <div class="value-desc">Precision in every design choice</div>
+              </div>
+            </div>
+            <div class="value-item">
+              <span class="value-icon">🤝</span>
+              <div>
+                <div class="value-name">Reliable</div>
+                <div class="value-desc">Deadlines are taken seriously</div>
+              </div>
+            </div>
+            <div class="value-item">
+              <span class="value-icon">✨</span>
+              <div>
+                <div class="value-name">Creative</div>
+                <div class="value-desc">Fresh ideas, thoughtful execution</div>
+              </div>
+            </div>
+          </div>
+
+          <a
+            href="assets/resume/Fontanilla_Aireese_Resume (2).pdf"
+            download
+            class="btn btn-primary"
+            style="margin-top: 2rem; display: inline-flex"
+          >
+            📄 Download Resume ✦
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio">
+      <div class="fade-in">
+        <span class="section-label">My Work</span>
+        <h2 class="section-title">Portfolio</h2>
+        <div class="divider"></div>
+        <p class="section-desc">
+          A curated collection of my graphic design work — social media
+          graphics, menu boards, branding, and carousels. Click a category to
+          explore.
+        </p>
+      </div>
+
+      <!-- CATEGORY CARDS -->
+      <div class="category-grid fade-in fade-in-delay-1">
+        <!-- Graphics for Posting -->
+        <div
+          class="cat-card cat-card-coral"
+          data-modal="social"
+          data-icon="📸"
+          data-icon-bg="coral"
+          data-title="Graphics for Posting"
+          data-subtitle="Social media posts, stories, carousels &amp; promotional content"
+          data-images='[{"src": "assets/images/image-01.jpg", "emoji": "\ud83d\udcf8", "w": 2048, "h": 2048}, {"src": "assets/images/image-02.jpg", "emoji": "\ud83c\udf38", "w": 2048, "h": 2048}, {"src": "assets/images/image-03.jpg", "emoji": "\ud83c\udf80", "w": 2048, "h": 2048}]'
+        >
+          <div class="cat-icon-wrap">📸</div>
+          <div class="cat-title">Graphics for<br />Posting</div>
+          <div class="cat-arrow">↗</div>
+        </div>
+
+        <!-- Menu Boards -->
+        <div
+          class="cat-card cat-card-pink"
+          data-modal="menu"
+          data-icon="🍽️"
+          data-icon-bg="pink"
+          data-title="Menu Boards"
+          data-subtitle="Beautiful, on-brand menu designs for cafes, restaurants &amp; food businesses"
+          data-images='[{"src": "assets/images/image-04.jpg", "emoji": "\ud83c\udf7d\ufe0f", "w": 1463, "h": 2048}, {"src": "assets/images/image-05.jpg", "emoji": "\u2615", "w": 1463, "h": 2048}, {"src": "assets/images/image-06.jpg", "emoji": "\ud83c\udf70", "w": 1260, "h": 2048}, {"src": "assets/images/image-07.jpg", "emoji": "\ud83e\udd64", "w": 787, "h": 1280}, {"src": "assets/images/image-08.jpg", "emoji": "\ud83c\udf5c", "w": 787, "h": 1280}, {"src": "assets/images/image-09.jpg", "emoji": "\ud83c\udf38", "w": 1260, "h": 2048}, {"src": "assets/images/image-10.jpg", "emoji": "\ud83c\udf71", "w": 787, "h": 1280}, {"src": "assets/images/image-11.jpg", "emoji": "\ud83e\uded6", "w": 1260, "h": 2048}, {"src": "assets/images/image-12.jpg", "emoji": "\ud83c\udf82", "w": 1260, "h": 2048}, {"src": "assets/images/image-13.jpg", "emoji": "\ud83c\udf79", "w": 1261, "h": 2048}]'
+        >
+          <div class="cat-icon-wrap">🍽️</div>
+          <div class="cat-title">Menu Boards</div>
+          <div class="cat-arrow">↗</div>
+        </div>
+
+        <!-- Branding -->
+        <div
+          class="cat-card cat-card-lav"
+          data-modal="branding"
+          data-icon="🎯"
+          data-icon-bg="lav"
+          data-title="Branding"
+          data-subtitle="Logo concepts, color palettes, typography &amp; brand identity"
+          data-images='[{"src": "assets/images/image-14.jpg", "emoji": "\ud83c\udfaf", "w": 6000, "h": 10125}, {"src": "assets/images/image-15.jpg", "emoji": "\ud83c\udfa8", "w": 6000, "h": 10125}, {"src": "assets/images/image-16.jpg", "emoji": "\ud83d\udca1", "w": 6000, "h": 10125}, {"src": "assets/images/image-17.jpg", "emoji": "\ud83d\udd8c\ufe0f", "w": 6000, "h": 10125}]'
+        >
+          <div class="cat-icon-wrap">🎯</div>
+          <div class="cat-title">Branding</div>
+          <div class="cat-arrow">↗</div>
+        </div>
+
+        <!-- Carousels -->
+        <div
+          class="cat-card cat-card-sage"
+          data-modal="carousel"
+          data-icon="🎠"
+          data-icon-bg="sage"
+          data-title="Carousels"
+          data-subtitle="Multi-slide carousel posts crafted for engagement &amp; storytelling"
+          data-images='[{"src": "assets/images/image-18.jpg", "emoji": "\ud83c\udfa0", "w": 3375, "h": 3375}, {"src": "assets/images/image-19.jpg", "emoji": "\ud83c\udf08", "w": 3375, "h": 3375}, {"src": "assets/images/image-20.jpg", "emoji": "\u2728", "w": 3375, "h": 3375}, {"src": "assets/images/image-21.jpg", "emoji": "\ud83c\udf80", "w": 3375, "h": 3375}, {"src": "assets/images/image-22.jpg", "emoji": "\ud83d\udcab", "w": 3375, "h": 3375}]'
+        >
+          <div class="cat-icon-wrap">🎠</div>
+          <div class="cat-title">Carousels</div>
+          <div class="cat-arrow">↗</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO MODAL OVERLAY -->
+    <div
+      class="portfolio-modal-overlay"
+      id="portfolioModalOverlay"
+      role="dialog"
+      aria-modal="true"
+    >
+      <div class="portfolio-modal" id="portfolioModal">
+        <div class="modal-header">
+          <div class="modal-header-left">
+            <div class="modal-cat-icon" id="modalIcon"></div>
+            <div>
+              <div class="modal-title" id="modalTitle"></div>
+              <div class="modal-subtitle" id="modalSubtitle"></div>
+            </div>
+          </div>
+          <button class="modal-close" id="modalClose" aria-label="Close">
+            ✕
+          </button>
+        </div>
+        <div class="modal-body">
+          <div class="modal-img-grid" id="modalImgGrid"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ZOOM LIGHTBOX -->
+    <div class="zoom-overlay" id="zoomOverlay">
+      <button class="zoom-close" id="zoomClose" aria-label="Close zoom">
+        ✕
+      </button>
+      <button class="zoom-nav zoom-prev" id="zoomPrev">&#8249;</button>
+      <div class="zoom-img-wrap">
+        <img id="zoomImg" src="" alt="Zoomed image" />
+      </div>
+      <button class="zoom-nav zoom-next" id="zoomNext">&#8250;</button>
+      <div class="zoom-counter" id="zoomCounter"></div>
+    </div>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <div class="fade-in">
+        <span class="section-label">What I Offer</span>
+        <h2 class="section-title">Services</h2>
+        <div class="divider"></div>
+        <p class="section-desc">
+          Tailored digital support to help your brand grow, look great, and run
+          smoothly — all in one place.
+        </p>
+      </div>
+
+      <div class="services-grid fade-in fade-in-delay-1">
+        <div class="service-card">
+          <div class="svc-icon svc-coral">🎨</div>
+          <h3>Graphic Design VA</h3>
+          <p>
+            Eye-catching, on-brand visuals made in Canva and IbisPaint — from
+            social media graphics to menu boards and branding, tailored to your
+            business.
+          </p>
+          <div class="svc-features">
+            <span class="svc-feature">Graphics for posting (social media)</span>
+            <span class="svc-feature">Menu board design</span>
+            <span class="svc-feature">Branding (logo, colors, fonts)</span>
+            <span class="svc-feature">Stories, carousels & promo content</span>
+            <span class="svc-feature">Consistent brand visuals</span>
+          </div>
+          <div class="svc-price">Tools: 🖌️ Canva · IbisPaint</div>
+        </div>
+        <div class="service-card">
+          <div class="svc-icon svc-pink">📧</div>
+          <h3>Email Management</h3>
+          <p>
+            Keep your inbox organized and your communication timely — I handle
+            your emails so you can focus on what matters most.
+          </p>
+          <div class="svc-features">
+            <span class="svc-feature">Inbox sorting & organization</span>
+            <span class="svc-feature">Email drafting & responses</span>
+            <span class="svc-feature">Follow-up & scheduling emails</span>
+            <span class="svc-feature">Spam filtering & folder setup</span>
+            <span class="svc-feature">Newsletter & campaign support</span>
+          </div>
+          <div class="svc-price">Platform: 📩 Gmail</div>
+        </div>
+        <div class="service-card">
+          <div class="svc-icon svc-lavender">📅</div>
+          <h3>Calendar Management</h3>
+          <p>
+            Never miss a meeting or deadline again — I manage your schedule, set
+            reminders, and keep everything running smoothly.
+          </p>
+          <div class="svc-features">
+            <span class="svc-feature">Appointment scheduling & booking</span>
+            <span class="svc-feature">Meeting coordination & invites</span>
+            <span class="svc-feature">Deadline & reminder tracking</span>
+            <span class="svc-feature">Calendar cleanup & organization</span>
+            <span class="svc-feature">Time-blocking & planning support</span>
+          </div>
+          <div class="svc-price">Tool: 📅 Google Calendar</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIGHT CONTACT PANEL (slides up, reveals dark underneath) -->
+    <section id="contact" class="contact-slide">
+      <div class="contact-wrap">
+        <div class="fade-in">
+          <span class="section-label">Let's Work Together</span>
+          <h2 class="section-title">Get in<br /><em>touch</em></h2>
+          <div class="divider"></div>
+          <p>
+            Have a project in mind or want to know more about my services? I'd
+            love to hear from you. Let's create something great together. ✨
+          </p>
+
+          <div class="contact-links">
+            <a href="mailto:denielleafontanilla@gmail.com" class="contact-link">
+              <div class="contact-link-icon cl-email">📧</div>
+              <div>
+                <div class="contact-link-label">EMAIL</div>
+                <div class="contact-link-value">
+                  denielleafontanilla@gmail.com
+                </div>
+              </div>
+            </a>
+            <a
+              href="https://wa.me/639619657987"
+              target="_blank"
+              class="contact-link"
+            >
+              <div class="contact-link-icon cl-wa">💬</div>
+              <div>
+                <div class="contact-link-label">WHATSAPP</div>
+                <div class="contact-link-value">+63 961 965 7987</div>
+              </div>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/denielle-aireese-fontanilla-9aa036342"
+              target="_blank"
+              class="contact-link"
+            >
+              <div class="contact-link-icon cl-li">🔗</div>
+              <div>
+                <div class="contact-link-label">LINKEDIN</div>
+                <div class="contact-link-value">
+                  Denielle Aireese Fontanilla
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="fade-in fade-in-delay-2">
+          <div class="contact-form">
+            <form
+              target="_blank"
+              action="https://formsubmit.co/denielleafontanilla@gmail.com"
+              method="POST"
+            >
+              <!-- FormSubmit config -->
+              <input
+                type="hidden"
+                name="_subject"
+                value="New Portfolio Inquiry 🌸"
+              />
+              <input type="hidden" name="_captcha" value="false" />
+              <input type="hidden" name="_template" value="table" />
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label">First Name</label>
+                  <input
+                    type="text"
+                    name="firstName"
+                    class="form-input"
+                    placeholder="Your name"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Last Name</label>
+                  <input
+                    type="text"
+                    name="lastName"
+                    class="form-input"
+                    placeholder="Last name"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Email Address</label>
+                <input
+                  type="email"
+                  name="email"
+                  class="form-input"
+                  placeholder="you@email.com"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Service Needed</label>
+                <select name="service" class="form-select" required>
+                  <option value="">Select a service...</option>
+                  <option>Graphic Design</option>
+                  <option>Email Management</option>
+                  <option>Calendar Management</option>
+                  <option>All Services</option>
+                  <option>Specific (please explain in the message box)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Your Message</label>
+                <textarea
+                  name="message"
+                  class="form-textarea"
+                  placeholder="Tell me about your project, goals, and timeline..."
+                  required
+                ></textarea>
+              </div>
+              <div class="form-submit">
+                <button type="submit" class="btn btn-primary">
+                  Send Message ✦
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIGHTBOX MODAL -->
+    <div
+      class="lightbox-overlay"
+      id="lightboxOverlay"
+      onclick="closeLightboxOutside(event)"
+    >
+      <div class="lightbox-box" id="lightboxBox">
+        <div class="lightbox-header">
+          <div class="lightbox-title-wrap">
+            <span class="lightbox-tag" id="lbTag"></span>
+            <span class="lightbox-title" id="lbTitle"></span>
+          </div>
+          <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+        </div>
+        <div class="lightbox-body">
+          <p class="lightbox-desc" id="lbDesc"></p>
+          <div class="lightbox-img-grid" id="lbGrid"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TOAST -->
+
+    <div class="toast" id="toast">✓ Message sent! I'll be in touch soon.</div>
+    <!-- FIXED MUSIC PLAYER -->
+    <div class="music-player" id="musicPlayer">
+      <button class="mp-play-btn" id="mpPlayBtn" aria-label="Play/Pause">
+        ▶
+      </button>
+      <div class="mp-info-block">
+        <div class="mp-song-name">Good Days</div>
+        <div class="mp-artist-name">SZA</div>
+        <div class="mp-track-bar" id="mpTrackBar">
+          <div class="mp-track-fill" id="mpTrackFill"></div>
+        </div>
+      </div>
+      <div class="mp-vol-block">
+        <span class="mp-vol-ico" id="mpVolIco">🔊</span>
+        <input
+          class="mp-vol-range"
+          id="mpVolRange"
+          type="range"
+          min="0"
+          max="100"
+          value="20"
+        />
+      </div>
+    </div>
+
+    <!-- Background audio -->
+    <audio id="bgMusic" loop preload="auto">
+      <source src="assets/music/mp3.mp3" type="audio/mpeg" />
+    </audio>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
